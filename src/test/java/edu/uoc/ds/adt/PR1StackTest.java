@@ -1,13 +1,8 @@
 package edu.uoc.ds.adt;
 
-import edu.uoc.ds.adt.sequential.Queue;
-import edu.uoc.ds.traversal.Iterator;
 import org.junit.After;
 import org.junit.Assert;
 import org.junit.Before;
-import org.junit.Test;
-
-import java.util.ArrayDeque;
 
 import static org.junit.Assert.*;
 import static edu.uoc.ds.adt.util.TestUtils.isPrime;
